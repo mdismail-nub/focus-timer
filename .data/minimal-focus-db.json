@@ -1,0 +1,375 @@
+{
+  "users": [
+    {
+      "id": "user-demo-alex",
+      "firstName": "Alex",
+      "lastName": "Rivera",
+      "username": "alex.rivera",
+      "email": "alex@minimalfocus.app",
+      "passwordHash": "4461b10168b3fd584a69692cf1397e8b:c49bb886985cc2a0012fc8d3da44eaea6030a1ba79ecf49e2f4a0649923cdf017c3faa38fb3be8f478761f035f6ab942baf8f731724cffb6b1011ca4e17d0940",
+      "avatarId": "sky",
+      "interests": [
+        "deep_work",
+        "coding",
+        "reading"
+      ],
+      "preferences": {
+        "theme": "light",
+        "defaultDurationMinutes": 25,
+        "dailyGoalMinutes": 120,
+        "autoNextSession": false,
+        "breakDurationMinutes": 5,
+        "soundId": "rain",
+        "soundMuted": false,
+        "soundVolume": 0.5,
+        "enabledWidgets": [
+          "timer",
+          "daily_progress",
+          "stats",
+          "streak"
+        ],
+        "notifications": {
+          "sessionCompletion": true,
+          "dailyGoal": true,
+          "streakReminder": true,
+          "leaderboardUpdates": false
+        }
+      },
+      "sessions": [
+        {
+          "id": "sess-5a600bf6-b1e9-4865-bccd-a7e1401b334a",
+          "completedAt": "2026-12-04T19:58:38.955Z",
+          "dateKey": "2026-12-04",
+          "durationMinutes": 50,
+          "mode": "deep_focus",
+          "blockedApps": [
+            "instagram",
+            "tiktok",
+            "youtube"
+          ]
+        },
+        {
+          "id": "sess-9e109e2f-6889-461a-8c4f-14cc52262be1",
+          "completedAt": "2026-12-04T19:58:21.917Z",
+          "dateKey": "2026-12-04",
+          "durationMinutes": 50,
+          "mode": "deep_focus",
+          "blockedApps": [
+            "instagram",
+            "tiktok",
+            "youtube"
+          ]
+        },
+        {
+          "id": "seed-s-1",
+          "completedAt": "2026-11-14T00:00:00.000Z",
+          "dateKey": "2026-11-14",
+          "durationMinutes": 50,
+          "mode": "focus",
+          "blockedApps": [],
+          "label": "Focus Sprint"
+        },
+        {
+          "id": "seed-s-2",
+          "completedAt": "2026-11-15T00:00:00.000Z",
+          "dateKey": "2026-11-15",
+          "durationMinutes": 25,
+          "mode": "focus",
+          "blockedApps": [],
+          "label": "Focus Sprint"
+        },
+        {
+          "id": "seed-s-3",
+          "completedAt": "2026-11-17T00:00:00.000Z",
+          "dateKey": "2026-11-17",
+          "durationMinutes": 75,
+          "mode": "deep_focus",
+          "blockedApps": [
+            "instagram",
+            "tiktok",
+            "youtube"
+          ],
+          "label": "Deep Focus Block"
+        },
+        {
+          "id": "seed-s-4",
+          "completedAt": "2026-11-18T00:00:00.000Z",
+          "dateKey": "2026-11-18",
+          "durationMinutes": 50,
+          "mode": "focus",
+          "blockedApps": [],
+          "label": "Focus Sprint"
+        },
+        {
+          "id": "seed-s-5",
+          "completedAt": "2026-11-19T00:00:00.000Z",
+          "dateKey": "2026-11-19",
+          "durationMinutes": 50,
+          "mode": "deep_focus",
+          "blockedApps": [
+            "instagram",
+            "tiktok",
+            "youtube"
+          ],
+          "label": "Deep Focus Block"
+        },
+        {
+          "id": "seed-s-6",
+          "completedAt": "2026-11-20T00:00:00.000Z",
+          "dateKey": "2026-11-20",
+          "durationMinutes": 100,
+          "mode": "deep_focus",
+          "blockedApps": [
+            "instagram",
+            "tiktok",
+            "youtube"
+          ],
+          "label": "Deep Focus Block"
+        },
+        {
+          "id": "seed-s-7",
+          "completedAt": "2026-11-21T00:00:00.000Z",
+          "dateKey": "2026-11-21",
+          "durationMinutes": 25,
+          "mode": "focus",
+          "blockedApps": [],
+          "label": "Focus Sprint"
+        },
+        {
+          "id": "seed-s-8",
+          "completedAt": "2026-11-23T00:00:00.000Z",
+          "dateKey": "2026-11-23",
+          "durationMinutes": 50,
+          "mode": "focus",
+          "blockedApps": [],
+          "label": "Focus Sprint"
+        },
+        {
+          "id": "seed-s-9",
+          "completedAt": "2026-11-24T00:00:00.000Z",
+          "dateKey": "2026-11-24",
+          "durationMinutes": 90,
+          "mode": "deep_focus",
+          "blockedApps": [
+            "instagram",
+            "tiktok",
+            "youtube"
+          ],
+          "label": "Deep Focus Block"
+        },
+        {
+          "id": "seed-s-10",
+          "completedAt": "2026-11-26T00:00:00.000Z",
+          "dateKey": "2026-11-26",
+          "durationMinutes": 50,
+          "mode": "focus",
+          "blockedApps": [],
+          "label": "Focus Sprint"
+        },
+        {
+          "id": "seed-s-11",
+          "completedAt": "2026-11-27T00:00:00.000Z",
+          "dateKey": "2026-11-27",
+          "durationMinutes": 60,
+          "mode": "deep_focus",
+          "blockedApps": [
+            "instagram",
+            "tiktok",
+            "youtube"
+          ],
+          "label": "Deep Focus Block"
+        },
+        {
+          "id": "seed-s-12",
+          "completedAt": "2026-11-29T00:00:00.000Z",
+          "dateKey": "2026-11-29",
+          "durationMinutes": 75,
+          "mode": "focus",
+          "blockedApps": [],
+          "label": "Focus Sprint"
+        },
+        {
+          "id": "seed-s-13",
+          "completedAt": "2026-11-30T00:00:00.000Z",
+          "dateKey": "2026-11-30",
+          "durationMinutes": 50,
+          "mode": "deep_focus",
+          "blockedApps": [
+            "instagram",
+            "tiktok",
+            "youtube"
+          ],
+          "label": "Deep Focus Block"
+        },
+        {
+          "id": "seed-s-14",
+          "completedAt": "2026-12-01T00:00:00.000Z",
+          "dateKey": "2026-12-01",
+          "durationMinutes": 90,
+          "mode": "deep_focus",
+          "blockedApps": [
+            "instagram",
+            "tiktok",
+            "youtube"
+          ],
+          "label": "Deep Focus Block"
+        },
+        {
+          "id": "seed-s-15",
+          "completedAt": "2026-12-02T00:00:00.000Z",
+          "dateKey": "2026-12-02",
+          "durationMinutes": 115,
+          "mode": "deep_focus",
+          "blockedApps": [
+            "instagram",
+            "tiktok",
+            "youtube"
+          ],
+          "label": "Deep Focus Block"
+        },
+        {
+          "id": "seed-s-16",
+          "completedAt": "2026-12-03T00:00:00.000Z",
+          "dateKey": "2026-12-03",
+          "durationMinutes": 75,
+          "mode": "focus",
+          "blockedApps": [],
+          "label": "Focus Sprint"
+        },
+        {
+          "id": "seed-s-17",
+          "completedAt": "2026-12-04T00:00:00.000Z",
+          "dateKey": "2026-12-04",
+          "durationMinutes": 50,
+          "mode": "deep_focus",
+          "blockedApps": [
+            "instagram",
+            "tiktok",
+            "youtube"
+          ],
+          "label": "Deep Focus Block"
+        }
+      ],
+      "customBlockedApps": []
+    },
+    {
+      "id": "user-99e68138-3230-4263-b9f8-9c19abbf30cd",
+      "firstName": "Elena",
+      "lastName": "Vance",
+      "username": "elena.vance",
+      "email": "elena.r2.1796414379314@example.com",
+      "passwordHash": "3d5cb18756342cc455dfce5359c22745:646a29a20a09a5d02c92fdfc0854c021397a36915263917e0fb1f4a71c6ee6f4bca763f8432bbf19f18253d5fed8b75fd74c9f8002ed9aa3ea824b6626e1cd5b",
+      "avatarId": "sky",
+      "interests": [
+        "deep_work",
+        "coding",
+        "reading"
+      ],
+      "preferences": {
+        "theme": "light",
+        "defaultDurationMinutes": 25,
+        "dailyGoalMinutes": 120,
+        "autoNextSession": false,
+        "breakDurationMinutes": 5,
+        "soundId": "rain",
+        "soundMuted": false,
+        "soundVolume": 0.5,
+        "enabledWidgets": [
+          "timer",
+          "daily_progress",
+          "streak",
+          "stats"
+        ],
+        "notifications": {
+          "sessionCompletion": true,
+          "dailyGoal": true,
+          "streakReminder": true,
+          "leaderboardUpdates": false
+        }
+      },
+      "sessions": [
+        {
+          "id": "sess-eab04e43-9ea0-4c78-868c-be8849a9a678",
+          "completedAt": "2026-12-04T19:59:41.107Z",
+          "dateKey": "2026-12-04",
+          "durationMinutes": 25,
+          "mode": "focus",
+          "blockedApps": []
+        }
+      ],
+      "customBlockedApps": []
+    }
+  ],
+  "competitors": [
+    {
+      "id": "c1",
+      "username": "maya.lin",
+      "displayName": "Maya Lin",
+      "avatarId": "cobalt",
+      "dailyMinutes": 195,
+      "weeklyMinutes": 940,
+      "allTimeMinutes": 8420,
+      "currentStreak": 28
+    },
+    {
+      "id": "c2",
+      "username": "soren.v",
+      "displayName": "Soren Vance",
+      "avatarId": "ink",
+      "dailyMinutes": 165,
+      "weeklyMinutes": 815,
+      "allTimeMinutes": 7190,
+      "currentStreak": 19
+    },
+    {
+      "id": "c3",
+      "username": "hana.k",
+      "displayName": "Hana Kim",
+      "avatarId": "sky",
+      "dailyMinutes": 140,
+      "weeklyMinutes": 720,
+      "allTimeMinutes": 6340,
+      "currentStreak": 16
+    },
+    {
+      "id": "c4",
+      "username": "liam.p",
+      "displayName": "Liam Park",
+      "avatarId": "sage",
+      "dailyMinutes": 95,
+      "weeklyMinutes": 560,
+      "allTimeMinutes": 4890,
+      "currentStreak": 11
+    },
+    {
+      "id": "c5",
+      "username": "noah.m",
+      "displayName": "Noah Patel",
+      "avatarId": "sand",
+      "dailyMinutes": 75,
+      "weeklyMinutes": 495,
+      "allTimeMinutes": 3920,
+      "currentStreak": 9
+    },
+    {
+      "id": "c6",
+      "username": "clara.r",
+      "displayName": "Clara Ruiz",
+      "avatarId": "rose",
+      "dailyMinutes": 45,
+      "weeklyMinutes": 360,
+      "allTimeMinutes": 2740,
+      "currentStreak": 6
+    },
+    {
+      "id": "c7",
+      "username": "devon.w",
+      "displayName": "Devon Wu",
+      "avatarId": "sky",
+      "dailyMinutes": 25,
+      "weeklyMinutes": 220,
+      "allTimeMinutes": 1680,
+      "currentStreak": 4
+    }
+  ]
+}

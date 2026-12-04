@@ -1,0 +1,6 @@
+{
+  "name": "Minimal Focus",
+  "description": "Mobile-first focus timer, deep app blocker, daily streak tracker, and global leaderboard with Swift and Kotlin native mobile modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
